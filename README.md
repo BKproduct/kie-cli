@@ -1,5 +1,7 @@
 # kie-cli
 
+[![CI](https://github.com/BKproduct/kie-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/BKproduct/kie-cli/actions/workflows/ci.yml)
+
 Command-line client and MCP server for the [KIE.ai](https://kie.ai) generation API.
 Create image and video jobs (Nano Banana Pro, Sora 2, Kling and other market models), wait for results and check credits from a terminal, a script or an AI agent.
 
@@ -100,6 +102,8 @@ claude mcp add kie -- kie-mcp
 make build   # builds bin/kie-cli
 make test
 ```
+
+Work happens on a branch and is merged through a pull request. CI runs build, vet and test on every pull request. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
